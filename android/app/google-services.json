@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "12455256706",
+    "project_id": "kharcha-book-mvp-ba208",
+    "storage_bucket": "kharcha-book-mvp-ba208.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:12455256706:android:0a9b89537520dc886dca9b",
+        "android_client_info": {
+          "package_name": "com.example.expence"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQi_weANII5WWjta6d8_5vfDvAEb0QvVg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
