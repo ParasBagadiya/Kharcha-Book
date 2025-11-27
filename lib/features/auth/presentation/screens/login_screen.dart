@@ -241,7 +241,7 @@ class _LoginScreenState extends State<LoginScreen>
                                 hintText: 'Enter 4-digit PIN',
                               ),
                               obscureText: true,
-                              maxLength: 4,
+                              maxLength: 6,
                               keyboardType: TextInputType.number,
                             ),
                             const SizedBox(height: 8),
