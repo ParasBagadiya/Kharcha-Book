@@ -202,9 +202,9 @@ class _RegistrationScreenState extends State<RegistrationScreen>
                                   hintText: '4-digit PIN',
                                 ),
                                 obscureText: true,
-                                maxLength: 4,
+                                maxLength: 6,
                                 keyboardType: TextInputType.number,
-                                validator: (value) => (value?.length ?? 0) != 4
+                                validator: (value) => (value?.length ?? 0) != 6
                                     ? '4-digit PIN required'
                                     : null,
                               ),
@@ -220,7 +220,7 @@ class _RegistrationScreenState extends State<RegistrationScreen>
                                   hintText: 'Re-enter PIN',
                                 ),
                                 obscureText: true,
-                                maxLength: 4,
+                                maxLength: 6,
                                 keyboardType: TextInputType.number,
                                 validator: (value) =>
                                     value != _pinController.text
